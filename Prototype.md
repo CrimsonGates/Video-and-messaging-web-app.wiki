@@ -1,3 +1,4 @@
 # Prototype
-![](https://raw.githubusercontent.com/cis557/project-video-and-messaging-web-app-557project-kai-haotian-lihan/main/misc/Prototype.png?token=ALPH22FNJWLOIMC6TVJYL4C75K334)
+![](https://github.com/CrimsonGates/Video-and-messaging-web-app/blob/main/misc/Prototype.png?raw=true)
+
 Desktop prototype
